@@ -1,0 +1,23 @@
+# Ignore all class lecture uploads
+/Lectures
+
+# Ignore class-specific information
+/Resources/schedule.pdf
+/Resources/syllabus.pdf
+
+# Ignore LaTeX compilation files to reduce clutter in repository
+/Notes/notes.aux
+/Notes/notes.fdb_latexmk
+/Notes/notes.fls
+/Notes/notes.log
+/Notes/notes.out
+/Notes/notes.synctex.gz
+/Notes/notes.toc
+/Script/script.ltjruby
+/Script/script.aux
+/Script/script.fdb_latexmk
+/Script/script.fls
+/Script/script.log
+/Script/script.out
+/Script/script.synctex.gz
+/Script/script.toc

@@ -1,0 +1,276 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fancyvrb}
+\usepackage{listings}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{courier}
+\usepackage{pdfpages}
+\usepackage{minted}
+\usepackage{caption}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{CJKutf8}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\urlstyle{same}
+
+
+
+\title{Japanese \& Genki Notes}
+\author{Jared Wood}
+\date{\today}
+
+% Custom Colors
+\definecolor{codebg}{rgb}{0.95,0.95,0.95}
+\definecolor{lightgray}{gray}{0.95}
+\definecolor{darkgray}{gray}{0.4}
+\definecolor{purple}{rgb}{0.58,0,0.82}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+
+% Code styling
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{codebg},
+    commentstyle=\color{dkgreen},
+    keywordstyle=\color{purple},
+    numberstyle=\tiny\color{gray},
+    stringstyle=\color{blue},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2
+}
+\lstset{style=mystyle}
+
+\usepackage{fancyhdr}
+\usepackage{xstring}
+\newcommand{\strippedsection}[1]{%
+  \StrBehind{#1}{ }[\Stripped]%
+  \markboth{\Stripped}{}%
+}
+\usepackage{etoolbox}  % for tracking current section/subsection
+
+% Fancy Header Setup
+\pagestyle{fancy}
+\fancyhf{}  % clear all default header/footer
+\renewcommand{\headrulewidth}{0.4pt}
+
+\usepackage{hyperref}
+% Section on left, subsection in center, TOC on right
+\fancyhead[L]{PAGE: \thepage}     % Section title
+\fancyhead[C]{\leftmark}    % Subsection title
+\fancyhead[R]{\hyperlink{toc}{\textbf{Back to TOC}}}  % TOC link
+
+% Track section/subsection titles
+\pretocmd{\section}{\strippedsection{#1}}{}{}
+\pretocmd{\subsection}{\markright{\thesubsection\quad#1}}{}{}
+
+% Remove numbering from sections and TOC
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0pt}{}
+\titleformat{\subsection}[block]{\normalfont\large\bfseries}{}{0pt}{}
+\setcounter{secnumdepth}{0}
+
+% Make headers show titles without numbers
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\subsectionmark}[1]{\markright{#1}}
+
+\begin{document}
+\begin{CJK}{UTF8}{min}
+
+
+\hypertarget{toc}{}
+\maketitle
+\tableofcontents
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END PAGE BUFFER
+% START L5
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L5}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L5
+% START L6
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L6}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L6
+% START L7
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L7}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L7
+% START L8
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L8}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L8
+% START L9
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L9}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L9
+% START L10
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L10}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L10
+% START L11
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L11}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L11
+% START L12
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{L12}
+
+% Page Contents
+\subsection{たんご（単語）- Vocabulary}
+\begin{tabularx}{\linewidth}{X | X | X}
+    \toprule
+    \textbf{Japanese (日本語)} & \textbf{Kanji} & \textbf{English (英語)} \\
+    \midrule
+     &  &  \\
+    \bottomrule
+\end{tabularx}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END L12
+% START Sources Cited
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Page Header
+\newpage
+\section{Sources Cited}
+
+% Page Contents
+\begin{itemize}
+    \item Dr. Hammine, M. (2026).  \emph{Japanese 1001}. College of Arts, Humanities, \& Social Sciences, University of Denver.
+    % Elementary Textbook (Genki I - 3rd Edition)
+    \item Banno, E., Ikeda, Y., Ohno, Y., Shinagawa, C., \& Tokashiki, K. (2020). \emph{Genki: An integrated course in elementary Japanese I} (3rd ed.). The Japan Times Publishing.
+    % Elementary Workbook (Genki I - 3rd Edition)
+    \item Banno, E., Ikeda, Y., Ohno, Y., Shinagawa, C., \& Tokashiki, K. (2020). \emph{Genki: An integrated course in elementary Japanese I workbook} (3rd ed.). The Japan Times Publishing.
+    % Elementary Textbook (Genki II - 3rd Edition)
+    \item Banno, E., Ikeda, Y., Ohno, Y., Shinagawa, C., \& Tokashiki, K. (2020). \emph{Genki: An integrated course in elementary Japanese II} (3rd ed.). The Japan Times Publishing.
+    % Elementary Workbook (Genki II - 3rd Edition)
+    \item Banno, E., Ikeda, Y., Ohno, Y., Shinagawa, C., \& Tokashiki, K. (2020). \emph{Genki: An integrated course in elementary Japanese II workbook} (3rd ed.). The Japan Times Publishing.
+    \item A Piece of Sushi. (2020). \emph{Hiragana + Katakana Chart}. \url{https://apieceofsushi.com/}.
+    \item JapanDict. (2010-2026). \emph{JapanDict: Free online Japanese dictionary}. \url{https://www.japandict.com/}.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% END Sources Cited
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{CJK}
+\end{document}
